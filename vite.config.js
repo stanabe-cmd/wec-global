@@ -8,6 +8,7 @@ const pages = {
     caseStudySuncargo: 'case-study-suncargo.html',
     caseStudyFood: 'case-study-food.html',
     caseStudyArch: 'case-study-arch.html',
+    caseStudyShinsei: 'case-study-shinsei.html',
     download: 'download.html',
     thanks: 'thanks.html',
 };

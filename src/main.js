@@ -447,6 +447,26 @@ document.querySelector('#app').innerHTML = `
             <a href="/case-study-arch.html" class="btn btn-outline">インタビューを読む <span class="arrow">→</span></a>
           </div>
         </div>
+
+        <div class="case-card">
+          <div class="case-img-wrapper">
+            <img src="/case_shinsei_1.jpg" alt="新生ビルテクノ株式会社様（清掃作業のイメージ）" class="case-img">
+            <span class="case-img-note">イメージ</span>
+          </div>
+          <div class="case-body">
+            <div class="case-profile">
+              <div class="case-company-info">
+                <p class="case-company-name">新生ビルテクノ株式会社様</p>
+                <div class="case-tags">
+                  <span class="case-tag">清掃</span>
+                  <span class="case-tag">特定技能：ビルクリーニング</span>
+                </div>
+              </div>
+            </div>
+            <h3 class="case-title">人手不足の現場を支える外国人材。大切なのは、国籍ではなく「一人ひとり」と向き合うこと</h3>
+            <a href="/case-study-shinsei.html" class="btn btn-outline">インタビューを読む <span class="arrow">→</span></a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
