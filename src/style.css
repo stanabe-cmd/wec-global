@@ -3865,3 +3865,35 @@ img[src*="logo-ma"].logo-item {
   color: #7a8899;
   text-align: right;
 }
+
+/* ===== 強みの数字: 4つ目(受け入れ先施設) ===== */
+.stats-card.card-4 {
+  bottom: 5%;
+  right: 8%;
+  z-index: 10;
+  animation-delay: -3s;
+}
+
+@media (max-width: 768px) {
+  .stats-card {
+    padding: 0.8rem 1rem;
+  }
+
+  .stats-label {
+    font-size: 0.68rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .stats-value {
+    font-size: 2rem;
+  }
+
+  .stats-value span {
+    font-size: 0.9rem;
+  }
+
+  .stats-card.card-1 { top: 2%; left: 2%; }
+  .stats-card.card-2 { top: 34%; right: 2%; }
+  .stats-card.card-3 { bottom: 4%; left: 2%; }
+  .stats-card.card-4 { bottom: 4%; right: 2%; }
+}

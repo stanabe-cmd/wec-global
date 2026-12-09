@@ -243,7 +243,11 @@ document.querySelector('#app').innerHTML = `
         </div>
         <div class="stats-card card-3">
           <span class="stats-label">受け入れ企業数</span>
-          <span class="stats-value">11<span>社</span></span>
+          <span class="stats-value">22<span>社</span></span>
+        </div>
+        <div class="stats-card card-4">
+          <span class="stats-label">受け入れ先施設</span>
+          <span class="stats-value">60<span>箇所</span></span>
         </div>
       </div>
     </div>
@@ -320,12 +324,14 @@ document.querySelector('#app').innerHTML = `
             <p class="group-role">日本 ｜ 人材紹介・登録支援機関</p>
             <h4>ワールドエンタプライズ株式会社</h4>
             <p>特定技能人材の紹介、来日後の生活支援・各種手続き、入社後の定着支援</p>
+            <a class="group-site" href="https://www.wecnrt.co.jp/" target="_blank" rel="noopener">ワールドエンタプライズのサイトを見る →</a>
           </div>
           <div class="group-org">
             <div class="group-logo"><img src="/logo-slj.png" alt="SAKURA LANKA JAPAN FOREIGN EMPLOYMENT (PVT) LTD"></div>
             <p class="group-role"><img src="/flag-lk.png" alt="" class="group-flag">スリランカ ｜ 現地法人</p>
             <h4>SAKURA LANKA JAPAN</h4>
             <p>現地での人材募集・選考、日本語・職種教育、来日前の準備</p>
+            <a class="group-site" href="https://sakuralankajapan.com/" target="_blank" rel="noopener">SAKURA LANKA JAPANのサイトを見る →</a>
           </div>
           <div class="group-org">
             <div class="group-logo"><img src="/logo-sgp.png" alt="SGP協同組合(サクラグローバルパートナー協同組合)"></div>
@@ -429,6 +435,7 @@ document.querySelector('#app').innerHTML = `
         <div class="case-card">
           <div class="case-img-wrapper">
             <img src="/case_arch_1.jpg" alt="食品加工の調理・盛り付けの現場" class="case-img">
+            <span class="case-img-note">イメージ</span>
           </div>
           <div class="case-body">
             <div class="case-profile">
