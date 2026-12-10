@@ -4004,3 +4004,167 @@ img[src*="logo-ma"].logo-item {
     background-position: 45% 12%;
   }
 }
+
+/* ===== 2026-12 トップをコーポレートサイトと同じ「全面写真のヒーロー」に =====
+   枠なしで写真を画面いっぱいに、左下に文字。色合い(紺の影・水色〜紫のグラデーション文字)も本社サイトに合わせる */
+.hero {
+  min-height: 0;
+  display: block;
+  padding: 80px 0 0;
+  background: #0b1626;
+}
+
+.hero-visual-card {
+  width: 100%;
+  max-width: none;
+  height: calc(100vh - 80px);
+  height: calc(100svh - 80px);
+  min-height: 560px;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.hero-bg-img {
+  object-position: center 30%;
+  filter: contrast(1.06) saturate(1.05);
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(90deg, rgba(8, 24, 46, 0.66) 0%, rgba(8, 24, 46, 0.34) 45%, rgba(8, 24, 46, 0.06) 78%),
+    linear-gradient(0deg, rgba(8, 24, 46, 0.5) 0%, rgba(8, 24, 46, 0) 50%),
+    linear-gradient(180deg, rgba(8, 24, 46, 0.28) 0%, rgba(8, 24, 46, 0) 30%),
+    rgba(12, 50, 100, 0.16);
+}
+
+.hero-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #1f7fc4;
+  mix-blend-mode: soft-light;
+  opacity: 0.28;
+}
+
+.hero-content {
+  position: absolute;
+  left: clamp(24px, 7vw, 120px);
+  right: 24px;
+  bottom: clamp(110px, 17vh, 190px);
+  height: auto;
+  max-width: none;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  align-items: flex-start;
+  justify-content: flex-end;
+  text-align: left;
+}
+
+.hero-tag {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 22px !important;
+  font-size: clamp(12px, 1.05vw, 15px) !important;
+  font-weight: 700;
+  letter-spacing: 0.35em;
+  color: #9fdcf5;
+}
+
+.hero.anim.is-ready .hero-tag {
+  transition-delay: 0.1s !important;
+}
+
+.hero-tag::before {
+  content: '';
+  width: 48px;
+  height: 1px;
+  background: currentColor;
+}
+
+.hero h1 {
+  font-size: clamp(28px, 3.8vw, 56px);
+  font-weight: 900;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  margin-bottom: 20px;
+  text-shadow: 0 2px 6px rgba(0, 20, 50, 0.35), 0 6px 36px rgba(0, 20, 50, 0.45);
+}
+
+.hero .highlight {
+  position: relative;
+  display: inline-block;
+  color: transparent;
+  background: linear-gradient(90deg, #9be4ff, #c9c6ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+}
+
+.hero .highlight::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.02em;
+  height: 0.07em;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #4fc3ec, #8f8ae6);
+}
+
+.hero-content p:not(.hero-tag) {
+  font-size: clamp(14px, 1.15vw, 17px);
+  line-height: 1.9;
+  margin: 0 0 30px;
+  text-shadow: 0 2px 12px rgba(0, 20, 50, 0.5);
+}
+
+.hero-btns {
+  justify-content: flex-start;
+}
+
+@media (max-width: 899px) {
+  .hero {
+    padding-top: 70px;
+  }
+
+  .hero-visual-card {
+    height: calc(100svh - 70px);
+    min-height: 600px;
+  }
+
+  .hero-bg-img {
+    object-position: 58% 30%;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(0deg, rgba(8, 24, 46, 0.88) 0%, rgba(8, 24, 46, 0.6) 45%, rgba(8, 24, 46, 0.3) 75%, rgba(8, 24, 46, 0.4) 100%), rgba(12, 50, 100, 0.12);
+  }
+
+  .hero-content {
+    left: 22px;
+    right: 22px;
+    bottom: 96px;
+  }
+
+  .hero-tag {
+    letter-spacing: 0.22em;
+    margin-bottom: 14px !important;
+  }
+
+  .hero-tag::before {
+    width: 28px;
+  }
+
+  .hero h1 {
+    font-size: 6.6vw;
+    line-height: 1.55;
+  }
+
+  .hero-btns {
+    margin: 0 !important;
+    max-width: 320px;
+  }
+}

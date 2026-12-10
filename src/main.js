@@ -7,6 +7,7 @@ document.querySelector('#app').innerHTML = `
       <img src="/cta-team.jpg" alt="空港カウンターで働く外国人スタッフと日本人スタッフ" class="hero-bg-img">
       <div class="hero-overlay"></div>
       <div class="container hero-content">
+        <p class="hero-tag">NEXT AND BEST HUMAN VALUE</p>
         <h1><span class="hero-h1-lead">特定技能、<br class="sp-only">育成就労（技能実習生）の紹介から</span><br><span class="highlight">生活サポートまで<br class="sp-only">一気通貫。</span></h1>
         <p>外国人材561名の支援実績を、貴社の力に。<br>WECは、現場を知るからこそできる質の高い採用支援を提供します。</p>
         <div class="hero-btns">
