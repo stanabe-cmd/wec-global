@@ -3535,10 +3535,6 @@ img[src*="logo-ma"].logo-item {
   box-shadow: 0 25px 50px -12px rgba(15, 95, 168, 0.45);
 }
 
-.hero-overlay {
-  background: linear-gradient(rgba(15, 70, 130, 0.3), rgba(15, 70, 130, 0.62));
-}
-
 .header.scrolled {
   background: linear-gradient(100deg, #0f5fa8 0%, #1f7fc4 60%, #3aa6dc 100%);
   box-shadow: 0 4px 15px rgba(15, 95, 168, 0.25);
@@ -3896,4 +3892,70 @@ img[src*="logo-ma"].logo-item {
   .stats-card.card-2 { top: 34%; right: 2%; }
   .stats-card.card-3 { bottom: 4%; left: 2%; }
   .stats-card.card-4 { bottom: 4%; right: 2%; }
+}
+
+/* ===== 2026-12 トップの色の見直し =====
+   - 写真全体にかけていた青い膜をやめ、文字の下だけ暗くして写真本来の色を出す
+   - 外枠の青グラデーションをやめ、白地+白いヘッダーのすっきりした見た目に */
+.header,
+.header.scrolled {
+  background: #fff;
+}
+
+.header {
+  box-shadow: 0 1px 0 rgba(10, 40, 80, 0.06);
+}
+
+.header.scrolled {
+  box-shadow: 0 6px 20px rgba(10, 40, 80, 0.08);
+}
+
+.nav a {
+  color: #1a2b40;
+}
+
+.nav a:hover {
+  color: #0f5fa8;
+}
+
+.nav .nav-note {
+  color: #0f5fa8;
+}
+
+.nav .nav-note:hover {
+  background: #0f5fa8;
+  border-color: #0f5fa8;
+  color: #fff;
+}
+
+.hero {
+  background: #fff;
+}
+
+.hero-visual-card {
+  box-shadow: 0 30px 60px -20px rgba(10, 30, 60, 0.35);
+}
+
+.hero-overlay {
+  background: linear-gradient(180deg, rgba(6, 16, 30, 0) 0%, rgba(6, 16, 30, 0.04) 34%, rgba(6, 16, 30, 0.5) 58%, rgba(6, 16, 30, 0.8) 100%);
+}
+
+@media (max-width: 899px) {
+  .hero-overlay {
+    background: linear-gradient(180deg, rgba(6, 16, 30, 0) 0%, rgba(6, 16, 30, 0.12) 22%, rgba(6, 16, 30, 0.6) 40%, rgba(6, 16, 30, 0.88) 100%);
+  }
+}
+
+/* 写真は少しだけコントラストと鮮やかさを上げる */
+.hero-bg-img {
+  filter: contrast(1.06) saturate(1.12);
+}
+
+@keyframes heroZoomIn {
+  from { transform: scale(1); filter: brightness(0.8) contrast(1.06) saturate(1.05); }
+  to   { transform: scale(1.12); filter: brightness(1) contrast(1.06) saturate(1.12); }
+}
+
+.hero.anim .hero-bg-img {
+  filter: brightness(0.8) contrast(1.06) saturate(1.05);
 }
