@@ -4,7 +4,7 @@ import { initReveal } from './reveal.js'
 document.querySelector('#app').innerHTML = `
   <section class="hero" id="hero">
     <div class="hero-visual-card">
-      <img src="/hero-main.jpg" alt="空港貨物の現場で働くスタッフ" class="hero-bg-img">
+      <img src="/cta-team.jpg" alt="空港カウンターで働く外国人スタッフと日本人スタッフ" class="hero-bg-img">
       <div class="hero-overlay"></div>
       <div class="container hero-content">
         <h1><span class="hero-h1-lead">特定技能、<br class="sp-only">育成就労（技能実習生）の紹介から</span><br><span class="highlight">生活サポートまで<br class="sp-only">一気通貫。</span></h1>
@@ -479,7 +479,7 @@ document.querySelector('#app').innerHTML = `
   </section>
 
   <section class="mid-cta">
-    <div class="mid-cta-photo" role="img" aria-label="空港カウンターで働く外国人スタッフと日本人スタッフ"></div>
+    <div class="mid-cta-photo" role="img" aria-label="空港貨物の現場で働くスタッフ"></div>
     <div class="container">
       <h2 class="mid-cta-title" style="color: white;">外国人採用の「失敗しない」<br>ノウハウが、ここにはあります。</h2>
       <div class="mid-cta-btns">
