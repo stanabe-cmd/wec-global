@@ -4294,3 +4294,19 @@ img[src*="logo-ma"].logo-item {
     font-size: 0.85rem;
   }
 }
+
+/* SNSアイコンはお問い合わせの左に */
+.header-cta .btn {
+  order: 3;
+  margin-left: 10px;
+}
+
+.header-cta .header-sns:first-of-type {
+  margin-left: 0;
+}
+
+@media (max-width: 768px) {
+  .header-cta .btn {
+    margin-left: 6px;
+  }
+}
