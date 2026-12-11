@@ -4190,3 +4190,17 @@ img[src*="logo-ma"].logo-item {
     background-position: center 30%;
   }
 }
+
+/* 写真が寄っていくとき、右端のメンバーが見切れないよう右側を基準にして控えめに寄る */
+@keyframes heroZoomArrival {
+  from { transform: scale(1); filter: brightness(0.8) contrast(1.06) saturate(1.05); }
+  to   { transform: scale(1.07); filter: brightness(1) contrast(1.06) saturate(1.05); }
+}
+
+.hero.anim .hero-bg-img {
+  transform-origin: 100% 62%;
+}
+
+.hero.anim.is-ready .hero-bg-img {
+  animation-name: heroZoomArrival;
+}
