@@ -4168,3 +4168,25 @@ img[src*="logo-ma"].logo-item {
     max-width: 320px;
   }
 }
+
+/* ===== 2026-12-11 トップは成田空港に到着したメンバーの写真、中間CTAは空港カウンターの写真に戻す ===== */
+.hero-bg-img {
+  object-position: center 62%;
+}
+
+@media (max-width: 899px) {
+  .hero-bg-img {
+    object-position: 50% 55%;
+  }
+}
+
+.mid-cta-photo {
+  background-image: url('/cta-team.jpg');
+  background-position: center 35%;
+}
+
+@media (max-width: 900px) {
+  .mid-cta-photo {
+    background-position: center 30%;
+  }
+}

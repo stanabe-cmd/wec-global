@@ -4,7 +4,7 @@ import { initReveal } from './reveal.js'
 document.querySelector('#app').innerHTML = `
   <section class="hero" id="hero">
     <div class="hero-visual-card">
-      <img src="/cta-team.jpg" alt="空港カウンターで働く外国人スタッフと日本人スタッフ" class="hero-bg-img">
+      <img src="/hero-arrival.jpg" alt="成田空港に到着した外国人材のみなさん" class="hero-bg-img">
       <div class="hero-overlay"></div>
       <div class="container hero-content">
         <p class="hero-tag">NEXT AND BEST HUMAN VALUE</p>
@@ -480,7 +480,7 @@ document.querySelector('#app').innerHTML = `
   </section>
 
   <section class="mid-cta">
-    <div class="mid-cta-photo" role="img" aria-label="空港貨物の現場で働くスタッフ"></div>
+    <div class="mid-cta-photo" role="img" aria-label="空港カウンターで働く外国人スタッフと日本人スタッフ"></div>
     <div class="container">
       <h2 class="mid-cta-title" style="color: white;">外国人採用の「失敗しない」<br>ノウハウが、ここにはあります。</h2>
       <div class="mid-cta-btns">
