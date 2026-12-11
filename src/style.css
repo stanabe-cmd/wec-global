@@ -4204,3 +4204,93 @@ img[src*="logo-ma"].logo-item {
 .hero.anim.is-ready .hero-bg-img {
   animation-name: heroZoomArrival;
 }
+
+/* ===== ヘッダー: お問い合わせの右に Instagram・Facebook ===== */
+.header-cta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-sns {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  color: #0f5fa8;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.header-cta .header-sns:first-of-type {
+  margin-left: 6px;
+}
+
+.header-sns:hover {
+  background: #0f5fa8;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .header-cta {
+    gap: 0;
+  }
+
+  .header-sns {
+    width: 32px;
+    height: 32px;
+  }
+
+  .header-sns svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .header-cta .header-sns:first-of-type {
+    margin-left: 4px;
+  }
+}
+
+/* SNSアイコンを足した分、メニューが折り返さないように */
+.header .container.header-inner,
+.header .header-inner {
+  max-width: 1360px;
+}
+
+.nav ul {
+  gap: clamp(0.9rem, 1.6vw, 1.6rem);
+}
+
+.nav a,
+.header-cta .btn {
+  white-space: nowrap;
+}
+
+@media (max-width: 1180px) {
+  .nav a {
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-cta .btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+  .nav ul {
+    gap: 0.7rem;
+  }
+
+  .nav a {
+    font-size: 0.76rem;
+  }
+
+  .header-cta .btn {
+    padding: 0.6rem 1.1rem;
+    font-size: 0.85rem;
+  }
+}
